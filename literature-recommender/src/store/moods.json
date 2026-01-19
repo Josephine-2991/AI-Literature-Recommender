@@ -1,0 +1,24 @@
+{
+  "Fiction": ["Curious", "Analytical", "Reflective", "Imaginative", "Emotional", "Thought-provoking", "Adventurous", "Philosophical", "Exploratory"],
+  "Non-fiction":["Informative", "Serious", "Educational", "Insightful", "Objective", "Reflective", "Inspirational", "Persuasive", "Analytical"],
+    
+  "Fantasy": ["Magical", "Whimsical", "Adventurous", "Dreamlike", "Epic", "Mystical", "Escapist", "Enchanting", "Heroic"]
+    ,
+    
+      "Science Fiction": ["Futuristic", "Suspenseful", "Intellectual", "Exploratory", "Dark", "Innovative", "Philosophical", "Dystopian", "Thought-provoking"]
+    ,
+    "Mystery": ["Suspenseful", "Curious", "Tense", "Intriguing", "Secretive", "Dark", "Investigative", "Puzzling", "Dramatic"]
+    ,
+     "Thriller": ["Intense", "Fast-paced", "Dangerous", "Suspenseful", "Gripping", "Urgent", "Dark", "Shocking", "High-stakes"]
+    ,
+    "Romance": ["Emotional", "Passionate", "Tender", "Heartfelt", "Warm", "Sentimental", "Hopeful", "Intimate", "Dramatic"]
+    ,
+    
+      "Historical": ["Nostalgic", "Reflective", "Serious", "Emotional", "Cultural", "Educational", "Thoughtful", "Dramatic", "Realistic"]
+    ,
+    "Horror": ["Fearful", "Dark", "Disturbing", "Tense", "Creepy", "Suspenseful", "Shocking", "Gloomy", "Haunting"]
+    ,
+    "Poetry" :["Emotional", "Reflective", "Calm", "Melancholic", "Romantic", "Thoughtful", "Deep", "Inspirational", "Expressive"]
+    
+
+}
